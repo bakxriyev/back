@@ -1,0 +1,88 @@
+# =====================================================
+# 📦 Node.js / NestJS Backend .gitignore
+# =====================================================
+
+# Node modules
+node_modules/
+
+# Build output (dist folder)
+dist/
+build/
+out/
+
+
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+jspm_packages/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Testing
+coverage/
+.nyc_output/
+
+# Debug
+*.pid
+*.seed
+*.pid.lock
+
+# Uploads / User images
+uploads/
+public/uploads/
+frontend/uploads/
+
+# PM2 log & dump files
+pids/
+*.pid
+*.seed
+*.pid.lock
+dump.rdb
+*.log
+
+# Docker
+docker-compose.override.yml
+docker-compose.local.yml
+
+# Misc
+*.orig
+*.rej
+
+# =====================================================
+# ✅ Optional (if you use Prisma, TypeORM, or other ORMs)
+# =====================================================
+
+# Prisma
+prisma/generated/
+prisma/migrations/
+
+# TypeORM cache
+typeorm-cache/
+
+# =====================================================
+# ✅ Optional: compiled JS from TS source (if not in dist)
+# =====================================================
+*.js.map
